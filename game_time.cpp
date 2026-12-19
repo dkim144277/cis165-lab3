@@ -1,8 +1,8 @@
 #include <iostream>
 
 // 78 and 144
-int TIME_LVL_1 = 78;
-int TIME_LVL_2 = 144;
+const int TIME_LVL_1 = 78;
+const int TIME_LVL_2 = 144;
 int diff_time = TIME_LVL_2 - TIME_LVL_1;
 
 // arithmetic
