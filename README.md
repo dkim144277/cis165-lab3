@@ -1,6 +1,6 @@
 # cis165-lab3
 # how to run
-To run `diamond` and `game_time.cpp`, download the files from the repository to your computer. Then, using onlinegdb.com, click on the "Upload File" at the top left of the programming window, and upload the file you downloaded. Set the language using the dropdown to C++ 17. Repeat for the other program you downloaded.
+To run `diamond.cpp` and `game_time.cpp`, download the files from the repository to your computer. Then, using onlinegdb.com, click on the "Upload File" at the top left of the programming window, and upload the file you downloaded. Set the language using the dropdown to C++ 17. Click "run" at the top of the screen to run the code. Repeat for the other program you downloaded.
 # tests
 ## diamond:
 test run 1:  
@@ -13,13 +13,13 @@ subsequent lines are the same as above but in reverse order
 lvl 1 time = 78 minutes i.e 1h 18m  
 lvl 2 time = 144 minutes i.e 2h 24m  
 therefore difference should be 1h 6m  
-test run 1: result is 1h 6m, looks good  
+actual result: Level 2 took 1 hr and 6 min longer than level 1.
   
 **NEW VALUES**  
 lvl 1 now 67 (1h7m)  
 lvl 2 now 128 (2h8m)  
 difference should be 1h1m  
-test run 1: result is 1h1m, also looks fine
+actual result: Level 2 took 1 hr and 1 min longer than level 1.
 # code explanations
 For `diamond.cpp`, I used a single `cout` statement to print a string line by line. Each part of the diamond had the proper spaces preceding each set of stars as I copied directly from the lab prompt. I checked the spaces by selecting the empty spaces and counting them.  
 
